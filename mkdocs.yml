@@ -1,5 +1,5 @@
 # Configuração do site institucional do AgroEcoLab (nome provisório).
-# Estrutura conforme o PRD v0.2, seção 9.3. Build local validado; sem deploy.
+# Estrutura conforme o PRD v0.2, seção 9.3. Build local e deploy em produção validados.
 
 site_name: AgroEcoLab
 site_description: >-

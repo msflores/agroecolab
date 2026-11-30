@@ -7,7 +7,7 @@ Este diretório contém o site institucional estático do AgroEcoLab (nome provi
 - Site: <https://msflores.github.io/agroecolab/>
 - Repositório: <https://github.com/msflores/agroecolab>
 
-**Estado: MVP publicado.** O build local passa em modo estrito e a publicação é feita pela branch `main` via GitHub Actions. Permanecem em aberto: e-mail de contato, licença do código e dos direitos editoriais, identidade visual definitiva e repositórios dos demais projetos.
+**Estado: MVP publicado e validado em produção no GitHub Pages.** O site está no ar em <https://msflores.github.io/agroecolab/>; o build local passa em modo estrito e o deploy automático pela branch `main` foi concluído com sucesso (workflow run #1). Permanecem em aberto: e-mail de contato, licença do código e dos direitos editoriais, identidade visual definitiva e repositórios dos demais projetos.
 
 ## Status de implementação
 
@@ -16,7 +16,8 @@ Este diretório contém o site institucional estático do AgroEcoLab (nome provi
 | MkDocs + tema Material | Configurado em `mkdocs.yml`; versões fixadas em `requirements.txt` |
 | Seis áreas do MVP | Páginas publicadas |
 | Três projetos, com estágios distintos | Ordem: 1) Base de Datasets, 2) AgroEcoGemma4-E2B, 3) Assistente via WhatsApp; sem links de repositório |
-| GitHub Actions / GitHub Pages | Workflow em `.github/workflows/deploy.yml`; publicação a partir da branch `main` |
+| GitHub Actions / GitHub Pages | Workflow em `.github/workflows/deploy.yml`; publicação automática a partir da branch `main` |
+| Deploy em produção | Validado no GitHub Pages (workflow run #1, `success`), com sitemap público preenchido |
 | Build local | `uv run mkdocs build --strict` concluído com código 0 |
 | Modelo de relatório | Criado em `docs/publicacoes/modelo-relatorio.md`, com todos os metadados exigidos |
 | Redação das páginas | Revisada para publicação em português brasileiro; aviso discreto do nome provisório mantido |
@@ -29,6 +30,7 @@ Este diretório contém o site institucional estático do AgroEcoLab (nome provi
 ```text
 site/
 ├── README.md
+├── PENDENCIAS.md
 ├── mkdocs.yml
 ├── requirements.txt
 ├── .gitignore
