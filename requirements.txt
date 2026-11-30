@@ -1,0 +1,5 @@
+# Dependências mínimas e fixadas do site institucional do AgroEcoLab.
+# Não usar intervalos de versão; atualizar de forma consciente e registrada.
+mkdocs==1.6.1
+# 9.7.7 corrige CVE-2026-73295 (XSS em search.suggest); versoes ate 9.7.6 afetadas.
+mkdocs-material==9.7.7

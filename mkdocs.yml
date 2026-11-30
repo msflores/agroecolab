@@ -1,0 +1,55 @@
+# Configuração do site institucional do AgroEcoLab (nome provisório).
+# Estrutura conforme o PRD v0.2, seção 9.3. Build local validado; sem deploy.
+
+site_name: AgroEcoLab
+site_description: >-
+  Pesquisa e experimentação em inteligência artificial aplicada à agroecologia
+  e à agricultura familiar: linhas de pesquisa, projetos e publicações.
+site_author: AgroEcoLab
+
+# URL canônica e sitemap do repositório público do site.
+site_url: https://msflores.github.io/agroecolab/
+
+# Esta pasta já se chama "site/". Usar "_site" como saída evita "site/site/".
+site_dir: _site
+
+theme:
+  name: material
+  language: pt-BR
+  features:
+    - navigation.top
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: green
+      accent: green
+      toggle:
+        icon: material/brightness-7
+        name: Alternar para tema escuro
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: green
+      accent: green
+      toggle:
+        icon: material/brightness-4
+        name: Alternar para tema claro
+
+nav:
+  - Início: index.md
+  - Sobre: sobre.md
+  - Linhas de pesquisa: pesquisa/index.md
+  - Projetos:
+      - Visão geral: projetos/index.md
+      - Base de Datasets Agroecológicos: projetos/datasets-agroecologicos.md
+      - AgroEcoGemma4-E2B: projetos/agroecogemma4-e2b.md
+      - Assistente via WhatsApp: projetos/assistente-whatsapp.md
+  - Publicações:
+      - Lista de publicações: publicacoes/index.md
+      - Modelo de relatório: publicacoes/modelo-relatorio.md
+  - Contato: contato.md
+
+markdown_extensions:
+  - toc:
+      permalink: true
+  - admonition
+  - attr_list

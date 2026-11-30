@@ -1,0 +1,7 @@
+# Saída do build do MkDocs (site_dir em mkdocs.yml)
+_site/
+
+# Ambiente local e cache do Python
+.venv/
+__pycache__/
+*.py[cod]
