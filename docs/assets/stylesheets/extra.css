@@ -1,0 +1,169 @@
+/* ==========================================================================
+   AgroEcoLab — identidade visual provisória
+   Paleta: Verde Floresta, Verde Sálvia, Terracota Solo, Papel Quente,
+   Pergaminho Suave e Grafite Escuro.
+   ========================================================================== */
+
+:root {
+  --agro-floresta: #1E4D3B;
+  --agro-salvia: #4A7C59;
+  --agro-terracota: #B56542;
+  --agro-papel: #F7F6F2;
+  --agro-pergaminho: #EAE6DC;
+  --agro-grafite: #1F2924;
+}
+
+/* Tipografia sem requisições externas: usa a fonte local quando existir.
+   O Material declara estas variáveis no body; por isso a sobrescrita é aqui. */
+body {
+  --md-text-font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, sans-serif;
+  --md-code-font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo,
+    Consolas, monospace;
+}
+
+/* --------------------------------------------------------------------------
+   Modo claro
+   -------------------------------------------------------------------------- */
+[data-md-color-scheme="default"] {
+  --md-primary-fg-color: var(--agro-floresta);
+  --md-primary-fg-color--light: #2E6B52;
+  --md-primary-fg-color--dark: #143629;
+  --md-accent-fg-color: var(--agro-terracota);
+  --md-accent-fg-color--transparent: rgba(181, 101, 66, 0.12);
+
+  --md-default-bg-color: var(--agro-papel);
+  --md-default-fg-color: var(--agro-grafite);
+  --md-default-fg-color--light: #4A5450;
+  --md-default-fg-color--lighter: #6B756F;
+  --md-default-fg-color--lightest: #A9B0AB;
+
+  --md-typeset-a-color: var(--agro-salvia);
+  --agro-link-hover: #8F4A2E; /* terracota escurecida: contraste AA sobre papel */
+
+  --md-code-bg-color: var(--agro-pergaminho);
+  --md-code-fg-color: var(--agro-grafite);
+  --md-typeset-table-color: rgba(30, 77, 59, 0.14);
+  --md-typeset-table-color--light: rgba(30, 77, 59, 0.07);
+  --md-typeset-mark-color: rgba(181, 101, 66, 0.22);
+
+  --agro-surface: var(--agro-pergaminho);
+  --agro-table-head: rgba(30, 77, 59, 0.10);
+  --agro-blockquote-bg: rgba(181, 101, 66, 0.06);
+}
+
+/* --------------------------------------------------------------------------
+   Modo escuro — mantém contraste acessível
+   -------------------------------------------------------------------------- */
+[data-md-color-scheme="slate"] {
+  --md-primary-fg-color: var(--agro-floresta);
+  --md-primary-fg-color--light: #2E6B52;
+  --md-primary-fg-color--dark: #143629;
+  --md-accent-fg-color: #D08A6A;
+  --md-accent-fg-color--transparent: rgba(208, 138, 106, 0.16);
+
+  --md-default-bg-color: #121A16;
+  --md-default-fg-color: #E8EDE9;
+  --md-default-fg-color--light: #B7C2BA;
+  --md-default-fg-color--lighter: #8C9A91;
+  --md-default-fg-color--lightest: #5E6B63;
+
+  --md-typeset-a-color: #9CC5A8;
+  --agro-link-hover: #D08A6A;
+
+  --md-code-bg-color: #1B2621;
+  --md-code-fg-color: #E8EDE9;
+  --md-typeset-table-color: rgba(156, 197, 168, 0.20);
+  --md-typeset-table-color--light: rgba(156, 197, 168, 0.10);
+
+  --agro-surface: #1B2621;
+  --agro-table-head: rgba(156, 197, 168, 0.12);
+  --agro-blockquote-bg: rgba(208, 138, 106, 0.08);
+}
+
+/* --------------------------------------------------------------------------
+   Cabeçalho e logotipo
+   -------------------------------------------------------------------------- */
+.md-header {
+  background-color: var(--md-primary-fg-color);
+}
+
+.md-header__button.md-logo {
+  margin: 0.1rem;
+  padding: 0.1rem;
+}
+
+.md-header__button.md-logo img,
+.md-header__button.md-logo svg {
+  width: 2rem;
+  height: 2rem;
+  border-radius: 50%;
+  object-fit: contain;
+}
+
+/* O Material oculta o logo abaixo de 76.23em; mantê-lo visível em telas
+   médias, onde há espaço, e ocultá-lo apenas em telas muito pequenas. */
+@media screen and (max-width: 76.234375em) and (min-width: 37.5em) {
+  .md-header__button.md-logo {
+    display: inline-block;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Links
+   -------------------------------------------------------------------------- */
+.md-typeset a {
+  text-decoration-color: rgba(74, 124, 89, 0.35);
+}
+
+.md-typeset a:hover,
+.md-typeset a:focus {
+  color: var(--agro-link-hover);
+  text-decoration-color: currentColor;
+}
+
+/* --------------------------------------------------------------------------
+   Superfícies: tabelas, citações e cartões
+   -------------------------------------------------------------------------- */
+.md-typeset table:not([class]) {
+  background-color: var(--agro-surface);
+  border: 1px solid var(--md-typeset-table-color);
+  border-radius: 0.2rem;
+  overflow: hidden;
+}
+
+.md-typeset table:not([class]) th {
+  background-color: var(--agro-table-head);
+  color: var(--md-default-fg-color);
+}
+
+.md-typeset table:not([class]) td {
+  border-top: 1px solid var(--md-typeset-table-color);
+}
+
+.md-typeset blockquote {
+  border-left: 0.2rem solid var(--agro-terracota);
+  background-color: var(--agro-blockquote-bg);
+  color: inherit;
+}
+
+.md-typeset .grid.cards > ul > li {
+  background-color: var(--agro-surface);
+  border-color: var(--md-typeset-table-color);
+}
+
+/* --------------------------------------------------------------------------
+   Acessibilidade e ajustes responsivos
+   -------------------------------------------------------------------------- */
+:focus-visible {
+  outline: 2px solid var(--md-accent-fg-color);
+  outline-offset: 2px;
+}
+
+@media screen and (max-width: 44.9375em) {
+  .md-header__button.md-logo img,
+  .md-header__button.md-logo svg {
+    width: 2rem;
+    height: 2rem;
+  }
+}

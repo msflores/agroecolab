@@ -13,23 +13,31 @@ site_url: https://msflores.github.io/agroecolab/
 # Esta pasta já se chama "site/". Usar "_site" como saída evita "site/site/".
 site_dir: _site
 
+extra_css:
+  - assets/stylesheets/extra.css
+
 theme:
   name: material
   language: pt-BR
+  logo: assets/images/logo-icone.png
+  favicon: assets/images/favicon.png
+  # Sem requisições externas de fontes: Inter/JetBrains Mono são usadas
+  # apenas se estiverem instaladas localmente; caso contrário, sistema.
+  font: false
   features:
     - navigation.top
   palette:
     - media: "(prefers-color-scheme: light)"
       scheme: default
-      primary: green
-      accent: green
+      primary: custom
+      accent: custom
       toggle:
         icon: material/brightness-7
         name: Alternar para tema escuro
     - media: "(prefers-color-scheme: dark)"
       scheme: slate
-      primary: green
-      accent: green
+      primary: custom
+      accent: custom
       toggle:
         icon: material/brightness-4
         name: Alternar para tema claro
