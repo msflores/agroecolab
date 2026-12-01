@@ -42,7 +42,7 @@ Lista de decisões e conteúdos ainda em aberto para o site em <https://msflores
 
 ## Conteúdo editorial
 
-- [ ] **Publicar a primeira publicação ou relatório real** — criar `docs/publicacoes/<slug>.md` a partir de `docs/publicacoes/modelo-relatorio.md`, atualizar a lista em `docs/publicacoes/index.md` e a navegação em `mkdocs.yml`. Ref.: PRD Seção 5.5.
+- [ ] **Publicar a primeira publicação ou relatório real** — criar `docs/publicacoes/<slug>.md` a partir de `docs/publicacoes/modelo-relatorio.md`, atualizar a lista em `docs/publicacoes/index.md` e a navegação em `mkdocs.yml`. Ref.: PRD Seção 5.5. *Parcial: relatório de 30/11/2026 (`openset-llm` + Bonsai-2-27B em Haswell) adicionado ao site; aguarda revisão editorial antes de marcar como publicado.*
 - [ ] **Atualizar continuamente o estágio dos três projetos** — impacta `docs/projetos/datasets-agroecologicos.md`, `docs/projetos/agroecogemma4-e2b.md`, `docs/projetos/assistente-whatsapp.md`, `docs/projetos/index.md` e a tabela de `docs/index.md`. Ref.: RF-10.
 - [ ] **Revisar textos quando houver resultados publicáveis** — impacta as páginas de projeto e de publicações; não apresentar avaliação de LLM como validação humana. Ref.: PRD Seção 12.
 - [ ] **Revisar links internos e acessibilidade a cada atualização de conteúdo** — impacto transversal em `docs/` e `mkdocs.yml`; validar com `uv run mkdocs build --strict`.

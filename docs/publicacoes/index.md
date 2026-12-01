@@ -4,7 +4,9 @@ Esta área reúne relatórios de experimentos, notas de pesquisa, revisões de l
 
 ## Lista de publicações
 
-Não há publicações disponíveis neste site até o momento.
+| Data | Publicação | Classificação | Estado |
+|---|---|---|---|
+| 30/11/2026 | [Testando um LLM de 27B apenas em CPU antiga: `openset-llm` e Bonsai-2-27B em Haswell (AVX2)](2026-11-30-openset-llm-bonsai-2-27b-haswell.md) | Experimental | Em revisão |
 
 ## Critérios de publicação
 
